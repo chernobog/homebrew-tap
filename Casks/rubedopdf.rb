@@ -1,9 +1,9 @@
 cask "rubedopdf" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.2.1"
-  sha256 arm:   "84d8abc08586cc4a84e9c09551c2b2349c3d7649c940ced93faa215405319478",
-         intel: "d21be78481c0954309f4620483b45638f642dbf3f6b1a8216137a890e2fb3dab"
+  version "0.2.3"
+  sha256 arm:   "d08412b51d7e20919252fd710f1ee86af34be4738ace4aafab71173b0874a1ad",
+         intel: "1e8a5e909f99531855acf3b71567b0ef080cd23581765167600d7b9703050e85"
 
   url "https://github.com/chernobog/RubedoPDF/releases/download/v#{version}/rubedopdf-#{version}-macos-#{arch}.dmg"
   name "RubedoPDF"
